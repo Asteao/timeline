@@ -6,8 +6,11 @@
   <title>Timeline</title>
   <!-- Root-relative so the app loads its assets no matter which
        path it is served at (the _redirects file serves it at every
-       path, e.g. /starship-flight-15). -->
-  <link rel="stylesheet" href="/styles.css">
+       path, e.g. /starship-flight-15). The ?v= query busts the
+       browser cache when the file changes: bump it whenever
+       app.js or styles.css changes (the _headers file alone did
+       not take effect for these). -->
+  <link rel="stylesheet" href="/styles.css?v=1">
 </head>
 <body>
   <!-- Minimap: a second copy of the timeline without labels, fixed
@@ -32,6 +35,6 @@
   </div>
   <div class="timeline-pad" aria-hidden="true"></div>
 
-  <script src="/app.js"></script>
+  <script src="/app.js?v=1"></script>
 </body>
 </html>
