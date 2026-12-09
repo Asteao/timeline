@@ -1,0 +1,9 @@
+# Every path that is not a real file serves the app, which reads
+# the timeline from the URL path (so /starship-flight-15 loads
+# the Starship timeline). This is a 200 rewrite, not a redirect:
+# the URL stays as requested. Real files — app.js, styles.css,
+# timelines/*.json, and this file itself — always take precedence
+# over this rule, so they are still served as themselves.
+# Only unmatched paths fall through to the app.
+# (Cloudflare Pages reads this file from the deployed root.)
+/* /index.html 200

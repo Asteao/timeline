@@ -4,7 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Timeline</title>
-  <link rel="stylesheet" href="styles.css">
+  <!-- Root-relative so the app loads its assets no matter which
+       path it is served at (the _redirects file serves it at every
+       path, e.g. /starship-flight-15). -->
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <!-- Minimap: a second copy of the timeline without labels, fixed
@@ -29,6 +32,6 @@
   </div>
   <div class="timeline-pad" aria-hidden="true"></div>
 
-  <script src="app.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

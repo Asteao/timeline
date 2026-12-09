@@ -1,6 +1,26 @@
-    // Relative so a branch preview loads its own copy of the timeline
-    // instead of the one on the live site.
-    const TIMELINE_URL = 'timelines/martin-2026-in-builds.json';
+    // Which timeline to load. The URL names it: a clean path such
+    // as /starship-flight-15 loads timelines/starship-flight-15.json,
+    // and / (no path) loads the default. A ?timeline=<id> parameter
+    // overrides the path. The paths are root-relative so they work
+    // from any URL depth (the _redirects file serves this app at
+    // every path), and so a branch preview loads its own copy of
+    // the timeline instead of the one on the live site.
+    // window.location is absent in the test harnesses, which load
+    // their data through a stubbed fetch, so default there.
+    const DEFAULT_TIMELINE_ID = 'martin-2026-in-builds';
+    const timelineIdFromUrl = () => {
+      const loc = window.location;
+      if (!loc) {
+        return DEFAULT_TIMELINE_ID;
+      }
+      const param = new URLSearchParams(loc.search || '').get('timeline');
+      if (param) {
+        return param;
+      }
+      const path = (loc.pathname || '').replace(/^\/+|\/+$/g, '');
+      return path || DEFAULT_TIMELINE_ID;
+    };
+    const timelineUrlFor = (id) => `/timelines/${id}.json`;
 
     let timeline = null;
 
@@ -996,7 +1016,17 @@
 
     console.log('Loading timeline…');
 
-    fetchTimeline(TIMELINE_URL)
+    const timelineId = timelineIdFromUrl();
+    fetchTimeline(timelineUrlFor(timelineId))
+      .catch((error) => {
+        // An unknown id (a bad link, or a timeline that was removed)
+        // falls back to the default instead of showing nothing.
+        if (timelineId !== DEFAULT_TIMELINE_ID) {
+          console.warn(`No timeline "${timelineId}" (${error.message}); loading the default instead.`);
+          return fetchTimeline(timelineUrlFor(DEFAULT_TIMELINE_ID));
+        }
+        throw error;
+      })
       .then((data) => {
         timeline = data;
         console.log('Loaded timeline:', data.title, `(${data.events.length} events)`);
