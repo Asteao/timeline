@@ -7,17 +7,6 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Custom slider zoom control, with the + / - buttons
-       inside the bar at each end. -->
-  <div class="zoom-slider">
-    <div class="slider-track" id="zoom-track" role="slider" tabindex="0" aria-label="Zoom level" aria-valuemin="0" aria-valuemax="127" aria-valuenow="0" aria-valuetext="1.0x">
-      <div class="slider-fill" aria-hidden="true"></div>
-      <button id="zoom-out" type="button" aria-label="Zoom out">-</button>
-      <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
-      <div class="slider-thumb" aria-hidden="true"></div>
-    </div>
-  </div>
-
   <!-- Minimap: a second copy of the timeline without labels, fixed
        to the top of the page (left in portrait), with a box showing
        the part currently in view. The dots, bars and viewport box
@@ -28,6 +17,11 @@
       <div class="minimap-viewport"></div>
     </div>
   </div>
+
+  <!-- Maximized event: the detail panel for the event being viewed
+       up close, centred on the page. Its contents are filled in by
+       app.js; it is only shown while an event is maximized. -->
+  <div class="event-detail"></div>
 
   <div class="timeline-pad" aria-hidden="true"></div>
   <div class="timeline-track">

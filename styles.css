@@ -20,6 +20,10 @@
       align-items: safe center;
       justify-content: safe center;
       overflow: auto;
+      /* Border-box, so the padding added in maximized mode (see
+         below) sits inside the viewport height instead of adding
+         a scrollable sliver past it. */
+      box-sizing: border-box;
     }
 
     /* Minimap: a second copy of the timeline without labels, fixed
@@ -94,90 +98,79 @@
       background: rgba(0, 0, 0, 0.06);
     }
 
-    /* Custom slider zoom control, fixed at the bottom centre.
-       No range input: the bar is a div, thick and rounded at both ends,
-       outlined with a thin light-grey line. The value indicator is a
-       thin white circle, the same size as the bar, with a thin
-       light-grey outline, and the part of the bar behind it fills with
-       semi-transparent light grey as the slider moves.
-       --frac (0 to 1) positions both. */
-    .zoom-slider {
+    /* Maximized event: while an event's details are shown, the
+       timeline is pushed to the bottom of the page in landscape
+       (the right side in portrait). The labels stay on the
+       timeline but only on one side — above the line in landscape,
+       left of it in portrait — because layoutLabels places them
+       into a single lane while maximized, so the other side stays
+       empty. */
+
+    /* The maximized event's detail panel: a white card centred on
+       the page, above the minimap and the labels. Hidden until an
+       event is maximized (see body.maximized above). It scrolls
+       internally if a long description outgrows it. */
+    .event-detail {
       position: fixed;
-      bottom: 1rem;
       left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 0.5rem;
-      align-items: center;
-    }
-
-    .slider-track {
-      position: relative;
-      width: 80vw;
-      height: 48px;
-      border: 1px solid #bbb;
-      border-radius: 999px;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      display: none;
+      max-width: min(520px, calc(100vw - 4rem));
+      max-height: calc(100dvh - 6rem);
+      overflow: auto;
+      box-sizing: border-box;
+      padding: 16px 20px;
       background: #fff;
-      cursor: pointer;
-      /* Without this, a touch-drag on the bar is taken over as a
-         page scroll after a few pixels: the browser cancels the
-         pointer stream and the thumb stops following the finger. */
-      touch-action: none;
-      overflow: hidden;
+      border: 1px solid #bbb;
+      border-radius: 4px;
+      font-size: 14px;
+      line-height: 1.5;
     }
 
-    .slider-fill {
-      position: absolute;
-      top: 0;
-      left: 0;
-      height: 100%;
-      width: calc(var(--frac, 0) * (100% - 48px) + 24px);
-      background: rgba(187, 187, 187, 0.35);
-      z-index: 0;
+    body.maximized .event-detail {
+      display: block;
     }
 
-    /* + / - buttons inside the bar, one at each end. They sit above
-       the fill and below the thumb, so at 1x the thumb covers the -
-       button (and at 128x it covers the + button) — in both cases the
-       covered button is the disabled one. */
-    .slider-track button {
+    .event-detail-close {
       position: absolute;
-      top: 0;
-      width: 48px;
-      height: 48px;
-      padding: 0;
-      font-size: 1.5rem;
+      top: 4px;
+      right: 8px;
+      padding: 4px 8px;
+      font-size: 20px;
       line-height: 1;
       background: transparent;
       border: none;
       cursor: pointer;
-      z-index: 1;
+      color: #777;
     }
 
-    .slider-track button:disabled {
-      opacity: 0.4;
-      cursor: default;
+    .event-detail-title {
+      font-weight: 600;
+      font-size: 16px;
+      padding-right: 24px;
     }
 
-    #zoom-out {
-      left: 0;
+    .event-detail-timestamp {
+      font-size: 12px;
+      color: #777;
+      margin-top: 2px;
     }
 
-    #zoom-in {
-      right: 0;
+    .event-detail-description {
+      margin-top: 8px;
+      color: #333;
     }
 
-    .slider-thumb {
-      position: absolute;
-      top: 0;
-      left: calc(var(--frac, 0) * (100% - 48px));
-      width: 48px;
-      height: 48px;
-      box-sizing: border-box;
-      border-radius: 50%;
-      border: 1px solid #bbb;
-      background: #fff;
-      z-index: 2;
+    .event-detail-sources {
+      margin-top: 12px;
+      font-size: 12px;
+    }
+
+    .event-detail-sources a,
+    .event-detail-sources span {
+      display: block;
     }
 
     .timeline-track {
@@ -200,6 +193,9 @@
 
     .timeline-line {
       background: #000;
+      /* Clicks on the line itself pass through to the track, so
+         clicking the empty track closes the maximized view. */
+      pointer-events: none;
     }
 
     .event-dot {
@@ -208,10 +204,11 @@
       height: 12px;
       border-radius: 50%;
       background: #000;
-      /* Dots render on top of bars but are not interactive, so clicks
-         pass through to the bar beneath instead of landing on a dot
-         and doing nothing. */
-      pointer-events: none;
+      /* Dots are clickable: clicking one maximizes its event.
+         A dot sits on top of a bar it overlaps, so it takes the
+         click for its own event. */
+      pointer-events: auto;
+      cursor: pointer;
     }
 
     .event-dot::after {
@@ -245,12 +242,11 @@
 
     /* Time-scale ticks: short dashes across the timeline marking
        unit boundaries, sized by unit (see --tick-size, set by JS).
-       They are the same light grey as the zoom slider (#bbb), so
-       they read as scale marks rather than events. They live in a
-       container appended after the dots and bars, so they paint
-       above them, and take no pointer events, so clicks pass
-       through to the bars beneath. Labels, appended later, paint
-       above the ticks. */
+       They are light grey (#bbb), so they read as scale marks
+       rather than events. They live in a container appended after
+       the dots and bars, so they paint above them, and take no
+       pointer events, so clicks pass through to the bars beneath.
+       Labels, appended later, paint above the ticks. */
     .timeline-ticks {
       position: absolute;
       inset: 0;
@@ -277,7 +273,9 @@
       border-radius: 4px;
       font-size: 12px;
       line-height: 1.35;
-      pointer-events: none;
+      /* Labels are clickable: clicking one maximizes its event. */
+      pointer-events: auto;
+      cursor: pointer;
       z-index: 1;
     }
 
@@ -309,6 +307,18 @@
            pointer events instead of zooming the page itself, so
            the pinch zooms the timeline (see the pinch handlers). */
         touch-action: pan-x;
+      }
+
+      /* Maximized: the track sits at the bottom of the page, a
+         rem up from the edge, and the detail panel is centred in
+         the space above it (14px is half the 28px strip). */
+      body.maximized {
+        align-items: flex-end;
+        padding-bottom: 1rem;
+      }
+
+      body.maximized .event-detail {
+        top: calc(50% - 14px);
       }
 
       .minimap {
@@ -450,6 +460,18 @@
         touch-action: pan-y;
       }
 
+      /* Maximized: the track sits at the right side of the page, a
+         rem in from the edge, and the detail panel is centred in
+         the space to its left (14px is half the 28px strip). */
+      body.maximized {
+        align-items: flex-end;
+        padding-right: 1rem;
+      }
+
+      body.maximized .event-detail {
+        left: calc(50% - 14px);
+      }
+
       .minimap {
         left: 1rem;
         top: 50%;
@@ -491,46 +513,6 @@
       .minimap-viewport {
         left: 0;
         right: 0;
-      }
-
-      /* In portrait the zoom slider moves to the right side and
-         runs vertically: the bar is tall and narrow, the thumb
-         travels top to bottom, + at the top and - at the bottom,
-         so the top of the bar is the maximum zoom. */
-      .zoom-slider {
-        bottom: auto;
-        left: auto;
-        right: 1rem;
-        top: 50%;
-        transform: translateY(-50%);
-      }
-
-      .slider-track {
-        width: 48px;
-        height: 80vh;
-        height: 80dvh;
-      }
-
-      .slider-fill {
-        top: auto;
-        bottom: 0;
-        width: 100%;
-        height: calc(var(--frac, 0) * (100% - 48px) + 24px);
-      }
-
-      #zoom-out {
-        top: auto;
-        bottom: 0;
-      }
-
-      #zoom-in {
-        right: auto;
-        left: 0;
-      }
-
-      .slider-thumb {
-        top: calc((1 - var(--frac, 0)) * (100% - 48px));
-        left: 0;
       }
 
       .timeline-pad {

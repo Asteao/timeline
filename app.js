@@ -23,28 +23,47 @@
     const minimapTrack = document.querySelector('.minimap-track');
     const minimapViewport = document.querySelector('.minimap-viewport');
 
+    // The maximized event's detail panel, filled in when an event is
+    // maximized. The panel itself lives in index.html; its fields
+    // are built here once, so maximizeEvent only has to fill them.
+    // Guarded: the test harnesses load this script without the
+    // page's markup, so the panel is absent there and this is
+    // skipped — maximizeEvent is never called in those harnesses.
+    const detailPanel = document.querySelector('.event-detail');
+    const detailClose = document.createElement('button');
+    detailClose.className = 'event-detail-close';
+    detailClose.type = 'button';
+    detailClose.setAttribute('aria-label', 'Close event details');
+    detailClose.textContent = '×';
+    const detailTitle = document.createElement('div');
+    detailTitle.className = 'event-detail-title';
+    const detailTimestamp = document.createElement('div');
+    detailTimestamp.className = 'event-detail-timestamp';
+    const detailDescription = document.createElement('div');
+    detailDescription.className = 'event-detail-description';
+    if (detailPanel) {
+      detailPanel.appendChild(detailClose);
+      detailPanel.appendChild(detailTitle);
+      detailPanel.appendChild(detailTimestamp);
+      detailPanel.appendChild(detailDescription);
+      detailClose.addEventListener('click', () => closeMaximized());
+    }
+
+    // The event currently shown maximized, or null. Declared here so
+    // it exists before any handler below can close the panel.
+    let maximizedEvent = null;
+
     // Zoom runs on a 0-127 scale, step 0 showing the whole timeline
     // (1x) and step 127 the maximum. The scale is geometric: each
-    // unit multiplies the zoom by the same ratio, so the slider feels
-    // even across the whole range. Positions on the scale are
-    // continuous, not just whole steps, so a click can land on the
-    // exact zoom that fits an event, and the slider moves smoothly;
-    // the quick methods still jump 16 units at a time. The maximum
-    // is set from the data when the timeline loads (see
-    // computeMaxZoom); until then it is the old 128x, which is also
-    // the floor, so a sparse timeline never loses range it used to
-    // have.
+    // unit multiplies the zoom by the same ratio, so it feels even
+    // across the whole range. Positions on the scale are continuous,
+    // not just whole steps, so zooming is smooth; the quick methods
+    // still jump 16 units at a time. The maximum is set from the
+    // data when the timeline loads (see computeMaxZoom); until then
+    // it is the old 128x, which is also the floor, so a sparse
+    // timeline never loses range it used to have.
     const ZOOM_STEPS = 128;
     const ZOOM_JUMP = 16;
-    // How much of the viewport a click-to-zoom fit fills: 90% in
-    // landscape, so the fitted range lands fully in view with a 5%
-    // margin at each side instead of exactly on the viewport edge.
-    // Portrait fills 85%: the phone viewport is much shorter in px
-    // while a label is the same absolute size, so 5% there leaves
-    // a tall label almost touching the edge (on a phone with the
-    // address bar shown, the tallest label is clipped outright).
-    const FIT_FRACTION = 0.9;
-    const FIT_FRACTION_PORTRAIT = 0.85;
     let maxZoom = 128;
     let zoomStep = 0;
     let zoom = 1;
@@ -116,25 +135,16 @@
     // The gap kept between neighbouring labels in a lane.
     const LABEL_GAP = 4;
 
-    const zoomInButton = document.getElementById('zoom-in');
-    const zoomOutButton = document.getElementById('zoom-out');
-    const zoomTrack = document.getElementById('zoom-track');
-
     function syncZoomUI() {
-      zoomInButton.disabled = zoomStep >= ZOOM_STEPS - 1;
-      zoomOutButton.disabled = zoomStep <= 0;
-      zoomTrack.style.setProperty('--frac', String(zoomStep / (ZOOM_STEPS - 1)));
-      zoomTrack.setAttribute('aria-valuenow', String(Math.round(zoomStep)));
-      zoomTrack.setAttribute('aria-valuetext', formatZoom(zoom));
       console.log('Zoom:', formatZoom(zoom));
       layoutLabels();
     }
 
     // Zoom to a step, keeping the timeline point under `anchor`
     // (client coordinates) in the same place on screen. Without an
-    // anchor the viewport centre is used, so buttons, slider and
-    // keyboard zoom into the middle. The point's fraction along the
-    // track is measured before the zoom and the page is scrolled
+    // anchor the viewport centre is used, so wheel, keyboard and
+    // double-click zoom into the middle. The point's fraction along
+    // the track is measured before the zoom and the page is scrolled
     // afterwards so that same fraction sits under the anchor again.
     // window.scrollTo clamps at the ends, so an anchor outside the
     // track (e.g. over the end padding) drifts slightly instead of
@@ -168,34 +178,6 @@
 
     function zoomOut(anchor) {
       setZoomStep(zoomStep - ZOOM_JUMP, anchor);
-    }
-
-    // Snap the zoom and scroll so a time range spans the page: the
-    // exact zoom at which the range fills 90% of the viewport in
-    // landscape (85% in portrait), with the range centred, so the
-    // fitted event lands fully in view with a margin at each side
-    // instead of exactly on the viewport edge. The scale is
-    // continuous, so this is the precise fit rather than the nearest
-    // step. Clicking a duration event's bar or label fits the event
-    // itself; clicking an off-screen label fits the union of the
-    // visible range and the event, so what is already on screen
-    // stays in view.
-    function zoomToRange(startFrac, endFrac) {
-      const landscape = window.matchMedia('(orientation: landscape)').matches;
-      const span = endFrac - startFrac;
-      const fitFraction = landscape ? FIT_FRACTION : FIT_FRACTION_PORTRAIT;
-      const exactFit = fitFraction / (0.8 * span);
-      const step = Math.min(ZOOM_STEPS - 1, Math.max(0, Math.log(exactFit) / Math.log(zoomForStep(1))));
-      setZoomStep(step);
-
-      const rect = track.getBoundingClientRect();
-      const trackLength = landscape ? rect.width : rect.height;
-      const mid = ((startFrac + endFrac) / 2) * trackLength;
-      if (landscape) {
-        window.scrollTo(rect.left + window.scrollX + mid - window.innerWidth / 2, window.scrollY);
-      } else {
-        window.scrollTo(window.scrollX, rect.top + window.scrollY + mid - window.innerHeight / 2);
-      }
     }
 
     // The maximum zoom is set from the data: far enough that the two
@@ -233,70 +215,6 @@
       syncZoomUI();
     }
 
-    // Baseline method: + / - buttons, now inside the slider bar.
-    // Their pointerdown must not reach the slider track, or pressing
-    // - would jump the zoom to 1x instead of stepping down one level.
-    zoomInButton.addEventListener('click', () => zoomIn());
-    zoomOutButton.addEventListener('click', () => zoomOut());
-    for (const button of [zoomInButton, zoomOutButton]) {
-      button.addEventListener('pointerdown', (event) => event.stopPropagation());
-    }
-
-    // Custom slider, log scale (1x to max zoom). Click or drag on
-    // the bar to set the zoom; arrow keys move a single unit when
-    // the bar has focus. In portrait the bar runs vertically, so
-    // the fraction is measured from the top: the top is the
-    // maximum zoom and the bottom is 1x.
-    function sliderStepFromEvent(event) {
-      const rect = zoomTrack.getBoundingClientRect();
-      const landscape = window.matchMedia('(orientation: landscape)').matches;
-      const frac = landscape
-        ? Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width))
-        : Math.min(1, Math.max(0, 1 - (event.clientY - rect.top) / rect.height));
-      return frac * (ZOOM_STEPS - 1);
-    }
-
-    let sliderDragging = false;
-
-    zoomTrack.addEventListener('pointerdown', (event) => {
-      sliderDragging = true;
-      zoomTrack.setPointerCapture(event.pointerId);
-      setZoomStep(sliderStepFromEvent(event));
-    });
-
-    zoomTrack.addEventListener('pointermove', (event) => {
-      if (sliderDragging) {
-        setZoomStep(sliderStepFromEvent(event));
-      }
-    });
-
-    zoomTrack.addEventListener('pointerup', () => {
-      sliderDragging = false;
-    });
-
-    // If the browser cancels the drag (e.g. it took the gesture
-    // over as a scroll), stop dragging too, or a later pointer
-    // move over the bar would move the zoom unexpectedly.
-    zoomTrack.addEventListener('pointercancel', () => {
-      sliderDragging = false;
-    });
-
-    zoomTrack.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowRight' || event.key === 'ArrowUp') {
-        event.preventDefault();
-        setZoomStep(zoomStep + 1);
-      } else if (event.key === 'ArrowLeft' || event.key === 'ArrowDown') {
-        event.preventDefault();
-        setZoomStep(zoomStep - 1);
-      } else if (event.key === 'Home') {
-        event.preventDefault();
-        setZoomStep(0);
-      } else if (event.key === 'End') {
-        event.preventDefault();
-        setZoomStep(ZOOM_STEPS - 1);
-      }
-    });
-
     // Scroll up to zoom in, scroll down to zoom out.
     // A mostly-horizontal swipe is panning, so it is left alone.
     // Wheel events arrive in small increments on a trackpad, so they
@@ -318,9 +236,12 @@
       }
     }, { passive: false });
 
-    // Keyboard: + / - to zoom by a jump, 0 to reset.
+    // Keyboard: + / - to zoom by a jump, 0 to reset, Esc to close
+    // the maximized event's panel.
     window.addEventListener('keydown', (event) => {
-      if (event.key === '+' || event.key === '=') {
+      if (event.key === 'Escape') {
+        closeMaximized();
+      } else if (event.key === '+' || event.key === '=') {
         zoomIn();
       } else if (event.key === '-' || event.key === '_') {
         zoomOut();
@@ -340,17 +261,27 @@
       }
     });
 
+    // Clicking the empty track (not an event) closes the maximized
+    // event's panel. Clicks on a dot, bar or label bubble up here
+    // too, but their target is the event element, not the track,
+    // so they maximize instead of closing.
+    track.addEventListener('click', (event) => {
+      if (event.target === track) {
+        closeMaximized();
+      }
+    });
+
     // Pinch to zoom on touch screens. Two fingers on the page zoom
     // the timeline, anchored at the midpoint between them, with the
     // zoom following the ratio of the finger distance to the distance
     // when the second finger landed — so spreading the fingers apart
     // zooms in and bringing them together zooms out, smoothly and
-    // continuously, like the slider. A single finger is left alone:
+    // continuously. A single finger is left alone:
     // the body's touch-action (pan-x in landscape, pan-y in
     // portrait) lets the browser keep single-finger panning, and
     // hands the two-finger gesture to the page as pointer events
     // instead of zooming the page itself. Touches starting on the
-    // zoom slider are the slider's own and are ignored here.
+    // minimap are the minimap's own and are ignored here.
     const pinchPointers = new Map();
     let pinchStartDistance = 0;
     let pinchStartZoom = 1;
@@ -400,7 +331,7 @@
       if (event.pointerType !== 'touch') {
         return;
       }
-      if (event.target.closest?.('.zoom-slider, .minimap')) {
+      if (event.target.closest?.('.minimap')) {
         return;
       }
       pinchPointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
@@ -432,8 +363,8 @@
       if (wasPinching) {
         pinchStartDistance = 0;
         // A pinch ending on a bar or label must not fire that
-        // element's click, which would snap-zoom and undo the
-        // pinch. Clicks for a short while after a pinch are
+        // element's click, which would maximize the event and undo
+        // the pinch. Clicks for a short while after a pinch are
         // swallowed below.
         pinchEndTime = Date.now();
       }
@@ -473,6 +404,63 @@
       } else {
         window.scrollTo(window.scrollX, rect.top + window.scrollY + point - window.innerHeight / 2);
       }
+    }
+
+    // Maximize an event: snap it to the centre of the page and show
+    // all its details in a panel there — the full description and
+    // its sources, which the small labels never show. The timeline
+    // is pushed to the bottom of the page in landscape (the right
+    // side in portrait) by the `maximized` class on the body (see
+    // styles.css), and the on-track labels are hidden while the
+    // panel is up. Clicking another event switches to it.
+    function maximizeEvent(event, frac) {
+      maximizedEvent = event;
+      detailTitle.textContent = event.title;
+      const startText = formatTimePoint(event.start);
+      detailTimestamp.textContent = event.end
+        ? `${startText} – ${formatTimePoint(event.end)}`
+        : startText;
+      detailDescription.textContent = event.description || '';
+      detailDescription.style.display = event.description ? '' : 'none';
+      // Sources are rebuilt each time: the old block is removed and
+      // a fresh one appended, so a second event never inherits the
+      // first one's links. A source without a URL (a book, an
+      // offline reference) is plain text, not a link.
+      const oldSources = detailPanel.querySelectorAll('.event-detail-sources')[0];
+      if (oldSources) {
+        oldSources.remove();
+      }
+      if (event.sources && event.sources.length) {
+        const sources = document.createElement('div');
+        sources.className = 'event-detail-sources';
+        for (const source of event.sources) {
+          const el = document.createElement(source.url ? 'a' : 'span');
+          el.textContent = source.label;
+          if (source.url) {
+            el.href = source.url;
+            el.target = '_blank';
+            el.rel = 'noopener';
+          }
+          sources.appendChild(el);
+        }
+        detailPanel.appendChild(sources);
+      }
+      document.body.classList.add('maximized');
+      centreViewOnFraction(frac);
+      // Re-lay out the labels: while maximized they go into a
+      // single lane (above the line in landscape, left of it in
+      // portrait), so the previews stay on one side of the timeline.
+      layoutLabels();
+    }
+
+    function closeMaximized() {
+      if (!maximizedEvent) {
+        return;
+      }
+      maximizedEvent = null;
+      document.body.classList.remove('maximized');
+      // Back to two lanes now the panel is gone.
+      layoutLabels();
     }
 
     let minimapDragging = false;
@@ -528,7 +516,9 @@
         if (event.style && event.style.color) {
           bar.style.background = event.style.color;
         }
-        bar.addEventListener('click', () => zoomToRange(position(starts[index]) / 100, position(ends[index]) / 100));
+        // Clicking a bar maximizes the event: it snaps to the
+        // centre of the page and its details expand in a panel.
+        bar.addEventListener('click', () => maximizeEvent(event, (position(starts[index]) + position(ends[index])) / 200));
         bars.push({ bar, span: ends[index] - starts[index] });
         labelTargets.push({ event, frac: (position(starts[index]) + position(ends[index])) / 2, startFrac: position(starts[index]) / 100, endFrac: position(ends[index]) / 100 });
       });
@@ -545,6 +535,8 @@
         if (event.style && event.style.color) {
           dot.style.background = event.style.color;
         }
+        // Clicking a dot maximizes the event, as clicking a bar does.
+        dot.addEventListener('click', () => maximizeEvent(event, position(starts[index]) / 100));
         track.appendChild(dot);
         labelTargets.push({ event, frac: position(starts[index]) });
       });
@@ -749,19 +741,19 @@
       return `${n}${suffix}`;
     }
 
-    // The timestamp for a label: how specific it is depends on the
-    // event's own precision and on how far in you are zoomed. The
-    // finest unit shown is the coarser of the two — a day-precision
-    // event never shows a time, and a second-precision event only
-    // shows seconds once you are zoomed in far enough for second
-    // ticks to resolve. So at 1x a day-precision event reads "Nov 12"
-    // and a second-precision event reads "Nov 13, 22:47"; zoom in and
-    // the second one gains its seconds. The year is added to the date
-    // when the timeline spans more than one calendar year, so a label
-    // is never ambiguous. Only the start time is shown; a duration
-    // event's length is already visible as its bar.
-    function formatTimestamp(event) {
-      const date = new Date(Date.parse(event.start.at));
+    // The timestamp for one time point (an event's start or end):
+    // how specific it is depends on the point's own precision and
+    // on how far in you are zoomed. The finest unit shown is the
+    // coarser of the two — a day-precision point never shows a time,
+    // and a second-precision point only shows seconds once you are
+    // zoomed in far enough for second ticks to resolve. So at 1x a
+    // day-precision point reads "Nov 12" and a second-precision
+    // point reads "Nov 13, 22:47"; zoom in and the second one gains
+    // its seconds. The year is added to the date when the timeline
+    // spans more than one calendar year, so a timestamp is never
+    // ambiguous.
+    function formatTimePoint(timePoint) {
+      const date = new Date(Date.parse(timePoint.at));
       const year = date.getUTCFullYear();
       const month = date.getUTCMonth();
       const day = date.getUTCDate();
@@ -770,7 +762,7 @@
       const second = date.getUTCSeconds();
       // TICK_UNITS is ordered finest to coarsest, so its index is
       // the precision rank; an unknown precision is treated as day.
-      let precisionIndex = TICK_UNITS.findIndex((u) => u.name === event.start.precision);
+      let precisionIndex = TICK_UNITS.findIndex((u) => u.name === timePoint.precision);
       if (precisionIndex === -1) {
         precisionIndex = TICK_UNITS.findIndex((u) => u.name === 'day');
       }
@@ -813,13 +805,23 @@
       return datePart + timePart;
     }
 
+    // The timestamp for a label: the event's start time. Only the
+    // start time is shown; a duration event's length is already
+    // visible as its bar. The maximized panel shows the end too.
+    function formatTimestamp(event) {
+      return formatTimePoint(event.start);
+    }
+
     // Labels: one small box per event, title plus the first few words
     // of its description, floating above or below the line. There is
     // only room for some of them, so each label is placed greedily in
     // time order into the first of two lanes (above, then below) where
     // it fits without overlapping a label already there; the rest are
-    // suppressed. Placement depends on pixel widths, so it is redone
-    // whenever the zoom or the window size changes.
+    // suppressed. While an event is maximized there is only one lane
+    // (above the line in landscape, left of it in portrait), so the
+    // previews stay on one side of the timeline. Placement depends
+    // on pixel widths, so it is redone whenever the zoom or the
+    // window size changes.
     // One label box for an event: title plus the first few words
     // of its description, with a border in the event's colour.
     // Events without a colour keep the default grey border.
@@ -855,21 +857,18 @@
       }
       const landscape = window.matchMedia('(orientation: landscape)').matches;
       const trackLength = landscape ? track.offsetWidth : track.offsetHeight;
-      const lanes = [[], []];
+      // One lane while an event is maximized (above the line in
+      // landscape, left of it in portrait), two lanes otherwise.
+      const lanes = Array.from({ length: maximizedEvent ? 1 : 2 }, () => []);
 
-      labelTargets.forEach(({ event, frac, startFrac, endFrac }) => {
+      labelTargets.forEach(({ event, frac }) => {
         const label = makeLabel(event);
         label.style.setProperty('--pos', `${frac}%`);
         track.appendChild(label);
-        // A duration event's label is clickable too, and snaps the
-        // zoom the same way its bar does. Other labels stay
-        // click-through (see .event-label), so they never swallow a
-        // click meant for something beneath them.
-        if (event.end) {
-          label.style.pointerEvents = 'auto';
-          label.style.cursor = 'pointer';
-          label.addEventListener('click', () => zoomToRange(startFrac, endFrac));
-        }
+        // Every label is clickable and maximizes its event, as its
+        // dot or bar does. (Labels take pointer events; see
+        // .event-label in styles.css.)
+        label.addEventListener('click', () => maximizeEvent(event, frac / 100));
         const size = landscape ? label.offsetWidth : label.offsetHeight;
         const centre = (frac / 100) * trackLength;
         const interval = [centre - size / 2 - LABEL_GAP, centre + size / 2 + LABEL_GAP];
@@ -952,14 +951,8 @@
       const trackStart = (landscape ? rect.left : rect.top) + scroll;
       const label = makeLabel(target.event);
       label.classList.add('offscreen-label', direction < 0 ? 'offscreen-before' : 'offscreen-after');
-      label.style.pointerEvents = 'auto';
-      label.style.cursor = 'pointer';
-      label.addEventListener('click', () => {
-        const [visStart, visEnd] = visibleFracRange();
-        const startFrac = target.startFrac ?? target.frac / 100;
-        const endFrac = target.endFrac ?? target.frac / 100;
-        zoomToRange(Math.min(visStart, startFrac), Math.max(visEnd, endFrac));
-      });
+      // Clicking it maximizes the event, as an on-screen label does.
+      label.addEventListener('click', () => maximizeEvent(target.event, target.frac / 100));
       track.appendChild(label);
       // Position it at the viewport edge: measure its size first,
       // then set --pos so its outer edge sits a small gap inside
