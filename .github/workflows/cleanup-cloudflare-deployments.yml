@@ -1,0 +1,38 @@
+# Delete old Cloudflare Pages deployments (older than 2 days),
+# except the live production deployment. Runs weekly, and can
+# also be run manually from the Actions tab (with an optional
+# dry run to see what would be deleted).
+name: Clean up old Cloudflare deployments
+
+on:
+  schedule:
+    # Every Monday at 09:00 UTC.
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "List what would be deleted without deleting anything"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete Cloudflare Pages deployments older than 2 days
+        env:
+          # Add these in the repo: Settings → Secrets and variables → Actions.
+          #   CLOUDFLARE_API_TOKEN   API token with Cloudflare Pages Edit access.
+          #   CLOUDFLARE_ACCOUNT_ID  Cloudflare account ID.
+          # If they live in a GitHub Environment instead, add
+          # `environment: <name>` to this job.
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_PROJECT_NAME: timeline-8x8
+          RETENTION_DAYS: "2"
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: bash .github/scripts/cleanup-cloudflare-deployments.sh
