@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-14",
+  "title": "Starship Flight 14",
+  "description": "Starship's 14th flight, from Starbase, Texas. Liftoff (T0) was Monday, September 28, 2026, at 12:48:59 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. The first Starship flight to reach orbit and the first to deliver operational payload to orbit, deploying 26 Starlink V3 satellites. One booster engine and one Raptor Vacuum shut down early; the flight was cut short and Starship splashed down in the Pacific Ocean north of Hawaii after about three hours.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2026-09-28T11:58:59Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-09-28T12:48:59Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2026-09-28T11:58:59Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2026-09-28T12:12:26Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2026-09-28T12:13:59Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2026-09-28T12:14:46Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel load underway",
+      "start": {
+        "at": "2026-09-28T12:14:48Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2026-09-28T12:27:19Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2026-09-28T12:46:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2026-09-28T12:46:49Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2026-09-28T12:48:29Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2026-09-28T12:48:42Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2026-09-28T12:48:56Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2026-09-28T12:48:59Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and returns for a controlled splashdown in the Gulf of America.",
+      "start": {
+        "at": "2026-09-28T12:48:59Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-09-28T12:56:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2026-09-28T12:49:57Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2026-09-28T12:51:19Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2026-09-28T12:51:21Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship reaches orbit, deploys 26 Starlink V3 satellites, and returns to splash down in the Pacific Ocean.",
+      "start": {
+        "at": "2026-09-28T12:51:21Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-09-28T15:57:29Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2026-09-28T12:51:26Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2026-09-28T12:52:06Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2026-09-28T12:55:34Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown",
+      "title": "Super Heavy landing burn shutdown",
+      "start": {
+        "at": "2026-09-28T12:56:00Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2026-09-28T12:57:10Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-orbital-insertion-burn-start",
+      "title": "Starship orbital insertion burn start",
+      "start": {
+        "at": "2026-09-28T13:14:27Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-orbital-insertion-burn-shutdown",
+      "title": "Starship orbital insertion burn shutdown",
+      "start": {
+        "at": "2026-09-28T13:14:46Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-start",
+      "title": "Payload deploy start",
+      "start": {
+        "at": "2026-09-28T13:23:17Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-complete",
+      "title": "Payload deploy complete",
+      "start": {
+        "at": "2026-09-28T13:53:49Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "deorbit-burn-start",
+      "title": "Deorbit burn start",
+      "start": {
+        "at": "2026-09-28T15:00:59Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "deorbit-burn-shutdown",
+      "title": "Deorbit burn shutdown",
+      "start": {
+        "at": "2026-09-28T15:01:10Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2026-09-28T15:17:51Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2026-09-28T15:36:29Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2026-09-28T15:37:06Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2026-09-28T15:39:10Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2026-09-28T15:39:12Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-3-to-2-engines",
+      "title": "Landing burn 3 to 2 engines",
+      "start": {
+        "at": "2026-09-28T15:57:19Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-2-to-1-engine",
+      "title": "Landing burn 2 to 1 engine",
+      "start": {
+        "at": "2026-09-28T15:57:25Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    },
+    {
+      "id": "splashdown",
+      "title": "Splashdown",
+      "description": "Starship splashes down in the Pacific Ocean north of Hawaii.",
+      "start": {
+        "at": "2026-09-28T15:57:29Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 14",
+          "url": "https://www.spacex.com/launches/starship-flight-14"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 14",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_14"
+        }
+      ]
+    }
+  ]
+}

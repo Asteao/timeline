@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-8",
+  "title": "Starship Flight 8",
+  "description": "Starship's eighth flight, from Starbase, Texas. Liftoff (T0) was Thursday, March 6, 2025, at 23:30:31 UTC. Booster 15 was caught by the tower, but Ship 34 lost four of its six Raptor engines during ascent and was destroyed — the second consecutive Block 2 ship failure. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "start": {
+        "at": "2025-03-06T22:15:31Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "end": {
+        "at": "2025-03-06T23:30:31Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#E69F00"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2025-03-06T22:15:31Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-03-06T22:44:32Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-03-06T22:47:32Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-03-06T22:49:09Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-03-06T22:54:56Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2025-03-06T23:10:51Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2025-03-06T23:27:11Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2025-03-06T23:27:41Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2025-03-06T23:30:01Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2025-03-06T23:30:21Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2025-03-06T23:30:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2025-03-06T23:30:31Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "start": {
+        "at": "2025-03-06T23:30:31Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "description": "Super Heavy ascends, separates, and returns to be caught by the tower.",
+      "end": {
+        "at": "2025-03-06T23:37:33Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#0072B2"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "start": {
+        "at": "2025-03-06T23:30:33Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "description": "Starship lifts off from Starbase, Texas.",
+      "category": "flight"
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2025-03-06T23:31:33Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2025-03-06T23:33:03Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2025-03-06T23:33:11Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "start": {
+        "at": "2025-03-06T23:33:11Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "description": "Starship ascends, but four of its six Raptor engines shut down during the burn; the ship loses attitude control and is destroyed.",
+      "end": {
+        "at": "2025-03-06T23:40:06Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#009E73"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2025-03-06T23:33:16Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2025-03-06T23:34:37Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-hot-stage-jettison",
+      "title": "Super Heavy hot-stage jettison",
+      "start": {
+        "at": "2025-03-06T23:34:39Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2025-03-06T23:37:05Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-catch",
+      "title": "Super Heavy landing burn shutdown and catch",
+      "start": {
+        "at": "2025-03-06T23:37:33Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "ship-loses-four-raptor-engines",
+      "title": "Ship loses four Raptor engines",
+      "start": {
+        "at": "2025-03-06T23:38:35Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 8",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_8"
+        }
+      ],
+      "description": "Four of Ship 34's six Raptor engines shut down and the ship enters an unrecoverable roll.",
+      "category": "flight"
+    },
+    {
+      "id": "ship-34-destroyed",
+      "title": "Ship 34 destroyed",
+      "start": {
+        "at": "2025-03-06T23:40:06Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 8",
+          "url": "https://www.spacex.com/launches/starship-flight-8"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 8",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_8"
+        }
+      ],
+      "description": "Ship 34 is destroyed after losing attitude control during ascent, at 23:40:06 UTC.",
+      "category": "flight"
+    }
+  ]
+}

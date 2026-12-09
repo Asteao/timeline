@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-7",
+  "title": "Starship Flight 7",
+  "description": "Starship's 7th flight, from Starbase, Texas. T0 was Thursday, January 16, 2025, at 22:37:00 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. Booster 14 was caught by Mechazilla, the second booster catch, but Ship 33 — the first Block 2 ship — was lost during ascent after a propellant leak, and broke apart over the Caribbean.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2025-01-16T21:22:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2025-01-16T22:37:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2025-01-16T21:22:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX load underway",
+      "start": {
+        "at": "2025-01-16T21:51:06Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel load underway",
+      "start": {
+        "at": "2025-01-16T21:54:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-01-16T21:55:36Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-01-16T22:01:32Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2025-01-16T22:17:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2025-01-16T22:33:40Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2025-01-16T22:34:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2025-01-16T22:36:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2025-01-16T22:36:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2025-01-16T22:36:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2025-01-16T22:37:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and returns to be caught by the tower.",
+      "start": {
+        "at": "2025-01-16T22:37:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2025-01-16T22:43:55Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2025-01-16T22:37:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2025-01-16T22:38:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2025-01-16T22:39:32Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2025-01-16T22:39:40Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship's first Block 2 flight ends in loss during ascent.",
+      "start": {
+        "at": "2025-01-16T22:39:40Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2025-01-16T22:48:23Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "description": "12 of 13 planned engines relight; one aborts on startup.",
+      "start": {
+        "at": "2025-01-16T22:39:44Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2025-01-16T22:40:38Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "hot-stage-jettison",
+      "title": "Hot-stage jettison",
+      "start": {
+        "at": "2025-01-16T22:40:42Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-transonic",
+      "title": "Super Heavy is transonic",
+      "start": {
+        "at": "2025-01-16T22:43:26Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2025-01-16T22:43:31Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-catch",
+      "title": "Super Heavy landing burn shutdown and catch",
+      "description": "Super Heavy is caught by Mechazilla — the second booster catch.",
+      "start": {
+        "at": "2025-01-16T22:43:55Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        }
+      ]
+    },
+    {
+      "id": "starship-engines-begin-to-fail",
+      "title": "Starship engines begin to fail",
+      "description": "Starship's Raptor engines shut down one by one after a propellant leak and fires in the aft section.",
+      "start": {
+        "at": "2025-01-16T22:44:39Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 7",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_7"
+        }
+      ]
+    },
+    {
+      "id": "telemetry-lost-from-starship",
+      "title": "Telemetry lost from Starship",
+      "description": "Telemetry from Starship is lost at 146 km altitude, 27 seconds before the planned engine cutoff.",
+      "start": {
+        "at": "2025-01-16T22:45:26Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 7",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_7"
+        }
+      ]
+    },
+    {
+      "id": "ship-33-destroyed",
+      "title": "Ship 33 destroyed",
+      "description": "Ship 33 breaks apart over the Caribbean after its flight termination system triggers.",
+      "start": {
+        "at": "2025-01-16T22:48:23Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 7",
+          "url": "https://www.spacex.com/launches/starship-flight-7"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 7",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_7"
+        }
+      ]
+    }
+  ]
+}

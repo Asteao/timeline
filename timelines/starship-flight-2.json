@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-2",
+  "title": "Starship Flight 2",
+  "description": "Starship's second flight test, from Starbase, Texas. Liftoff (T0) was Saturday, November 18, 2023, at 13:02:50 UTC. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0, cross-checked against Wikipedia. Starship achieved the first successful hot-stage separation and reached space, but both stages were lost.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2023-11-18T11:02:50Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2023-11-18T13:02:50Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#E69F00" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2023-11-18T11:02:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-begins",
+      "title": "Booster LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2023-11-18T11:25:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-begins",
+      "title": "Booster fuel (liquid methane) load begins",
+      "start": {
+        "at": "2023-11-18T11:25:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-begins",
+      "title": "Ship fuel (liquid methane) load begins",
+      "start": {
+        "at": "2023-11-18T11:45:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-begins",
+      "title": "Ship LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2023-11-18T11:49:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Super Heavy Raptor engine chill",
+      "start": {
+        "at": "2023-11-18T12:43:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "flame-deflector-activation",
+      "title": "Flame deflector activation",
+      "start": {
+        "at": "2023-11-18T13:02:40Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2023-11-18T13:02:47Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2023-11-18T13:02:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas. All 33 Raptor engines start, the first full-duration ascent burn.",
+      "start": {
+        "at": "2023-11-18T13:02:50Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and begins its boostback burn before breaking up over the Gulf of Mexico.",
+      "start": {
+        "at": "2023-11-18T13:02:50Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2023-11-18T13:06:11Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#0072B2" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 2",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_2"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2023-11-18T13:03:42Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2023-11-18T13:05:29Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2023-11-18T13:05:31Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship separates by hot-staging and reaches space, but is lost near the end of its ascent burn.",
+      "start": {
+        "at": "2023-11-18T13:05:31Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2023-11-18T13:10:55Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#009E73" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 2",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_2"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2023-11-18T13:05:43Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-booster-destroyed",
+      "title": "Super Heavy booster destroyed",
+      "description": "The booster breaks up over the Gulf of Mexico during its boostback burn, after a liquid oxygen filter blockage caused progressive engine failures.",
+      "start": {
+        "at": "2023-11-18T13:06:11Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 2",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_2"
+        }
+      ]
+    },
+    {
+      "id": "starship-destroyed",
+      "title": "Starship destroyed",
+      "description": "Starship is lost near the end of its ascent burn, after a planned liquid oxygen vent caused fires and the flight termination system was triggered. It reached about 150 km altitude, the first Starship to reach outer space.",
+      "start": {
+        "at": "2023-11-18T13:10:55Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 2",
+          "url": "https://www.spacex.com/launches/starship-flight-2"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 2",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_2"
+        }
+      ]
+    }
+  ]
+}

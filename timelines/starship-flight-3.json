@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-3",
+  "title": "Starship Flight 3",
+  "description": "Starship's third flight test, from Starbase, Texas. Liftoff (T0) was Thursday, March 14, 2024, at 13:25:00 UTC. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0, cross-checked against Wikipedia. Starship reached space and completed a full-duration ascent burn for the first time, opened its payload door and demonstrated propellant transfer, but both stages were lost.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2024-03-14T12:10:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-03-14T13:25:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#E69F00" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2024-03-14T12:10:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-begins",
+      "title": "Ship LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2024-03-14T12:32:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-begins",
+      "title": "Ship fuel (liquid methane) load begins",
+      "start": {
+        "at": "2024-03-14T12:34:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-begins",
+      "title": "Booster LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2024-03-14T12:43:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-begins",
+      "title": "Booster fuel (liquid methane) load begins",
+      "start": {
+        "at": "2024-03-14T12:44:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2024-03-14T13:05:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2024-03-14T13:21:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2024-03-14T13:22:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2024-03-14T13:24:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "flame-deflector-activation",
+      "title": "Flame deflector activation",
+      "start": {
+        "at": "2024-03-14T13:24:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2024-03-14T13:24:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2024-03-14T13:25:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas. All 33 Raptor engines start for a full-duration ascent burn.",
+      "start": {
+        "at": "2024-03-14T13:25:00Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and attempts a landing burn before being destroyed at about 462 m altitude.",
+      "start": {
+        "at": "2024-03-14T13:25:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-03-14T13:32:01Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#0072B2" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2024-03-14T13:25:52Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2024-03-14T13:27:42Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2024-03-14T13:27:44Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship separates by hot-staging, reaches orbit, opens its payload door and demonstrates propellant transfer, but is lost during reentry.",
+      "start": {
+        "at": "2024-03-14T13:27:44Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-03-14T14:14:41Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#009E73" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2024-03-14T13:27:55Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "description": "The boostback burn ends prematurely after a liquid oxygen filter blockage shuts down several engines.",
+      "start": {
+        "at": "2024-03-14T13:28:50Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "description": "Only 2 of 13 engines ignite for the landing burn.",
+      "start": {
+        "at": "2024-03-14T13:31:46Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-booster-destroyed",
+      "title": "Super Heavy booster destroyed",
+      "description": "The booster is destroyed by the flight termination system at about 462 m altitude during its landing burn.",
+      "start": {
+        "at": "2024-03-14T13:32:01Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2024-03-14T13:33:35Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "payload-door-opens",
+      "title": "Payload door opens",
+      "start": {
+        "at": "2024-03-14T13:36:56Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "propellant-transfer-demonstration",
+      "title": "Propellant transfer demonstration",
+      "start": {
+        "at": "2024-03-14T13:49:31Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "payload-door-closes",
+      "title": "Payload door closes",
+      "start": {
+        "at": "2024-03-14T13:53:21Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "starship-atmospheric-reentry",
+      "title": "Starship atmospheric reentry",
+      "start": {
+        "at": "2024-03-14T14:14:05Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    },
+    {
+      "id": "starship-destroyed",
+      "title": "Starship destroyed",
+      "description": "Starship is lost during reentry at about 65 km altitude, after a stuck roll valve left it unable to control its attitude. It was the first Starship to reach space and complete a full-duration ascent burn.",
+      "start": {
+        "at": "2024-03-14T14:14:41Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 3",
+          "url": "https://www.spacex.com/launches/starship-flight-3"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 3",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_3"
+        }
+      ]
+    }
+  ]
+}

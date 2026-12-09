@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-9",
+  "title": "Starship Flight 9",
+  "description": "Starship's ninth flight, from Starbase, Texas. Liftoff (T0) was Tuesday, May 27, 2025, at 23:36:28 UTC. Booster 14 flew again — the first Super Heavy reuse — but disintegrated just after landing burn ignition over the Gulf of Mexico. Ship 35 reached its planned velocity, the first Block 2 ship to do so, but a propellant leak and loss of attitude control prevented its in-space objectives, and the ship was lost during reentry. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "start": {
+        "at": "2025-05-27T22:21:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "end": {
+        "at": "2025-05-27T23:36:28Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#E69F00"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2025-05-27T22:21:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-05-27T22:44:51Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-05-27T22:51:08Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-05-27T22:54:51Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-05-27T23:00:36Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2025-05-27T23:16:48Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2025-05-27T23:33:08Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2025-05-27T23:33:38Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2025-05-27T23:35:58Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2025-05-27T23:36:18Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2025-05-27T23:36:25Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2025-05-27T23:36:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "start": {
+        "at": "2025-05-27T23:36:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "description": "Super Heavy ascends, separates, and returns for a planned splashdown in the Gulf of Mexico, testing a steeper descent. It disintegrates just after landing burn ignition.",
+      "end": {
+        "at": "2025-05-27T23:42:44Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#0072B2"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "start": {
+        "at": "2025-05-27T23:36:30Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "description": "Starship lifts off from Starbase, Texas.",
+      "category": "flight"
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2025-05-27T23:37:30Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2025-05-27T23:39:03Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2025-05-27T23:39:05Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "start": {
+        "at": "2025-05-27T23:39:05Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "description": "Starship reaches its planned velocity, the first Block 2 ship to do so, but a propellant leak and loss of attitude control prevent its in-space objectives; the ship is passivated and lost during reentry.",
+      "end": {
+        "at": "2025-05-28T00:23:16Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#009E73"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2025-05-27T23:39:15Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2025-05-27T23:39:55Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-hot-stage-jettison",
+      "title": "Super Heavy hot-stage jettison",
+      "start": {
+        "at": "2025-05-27T23:39:57Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2025-05-27T23:42:42Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "booster-14-disintegrates",
+      "title": "Booster 14 disintegrates",
+      "start": {
+        "at": "2025-05-27T23:42:44Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 9",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_9"
+        }
+      ],
+      "description": "Booster 14 disintegrates over the Gulf of Mexico just after landing burn ignition, at 23:42:44 UTC. No catch was planned; it was testing a steeper angle of attack on descent.",
+      "category": "flight"
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2025-05-27T23:45:28Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "starlink-simulator-deploy-demo",
+      "title": "Starlink simulator deploy demo",
+      "start": {
+        "at": "2025-05-27T23:54:54Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 9",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_9"
+        }
+      ],
+      "description": "The payload door fails to open, so the eight Starlink simulators are not deployed.",
+      "category": "flight"
+    },
+    {
+      "id": "ship-35-telemetry-lost",
+      "title": "Ship 35 telemetry lost",
+      "start": {
+        "at": "2025-05-28T00:23:16Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 9",
+          "url": "https://www.spacex.com/launches/starship-flight-9"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 9",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_9"
+        }
+      ],
+      "description": "Ship 35 loses attitude control and telemetry, at 00:23:16 UTC on May 28; SpaceX passivates the vehicle and it disintegrates during reentry in the Indian Ocean.",
+      "category": "flight"
+    }
+  ]
+}

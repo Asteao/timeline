@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-1",
+  "title": "Starship Flight 1",
+  "description": "Starship's first flight test, from Starbase, Texas. Liftoff (T0) was Thursday, April 20, 2023, at 13:33:09 UTC. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0, cross-checked against Wikipedia. The vehicle lost thrust-vector control, the stages never separated, and the flight termination system destroyed the vehicle about four minutes after liftoff.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2023-04-20T11:33:09Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2023-04-20T13:33:09Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#E69F00" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2023-04-20T11:33:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-begins",
+      "title": "Booster LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2023-04-20T11:54:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-begins",
+      "title": "Booster fuel (liquid methane) load begins",
+      "start": {
+        "at": "2023-04-20T11:54:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-begins",
+      "title": "Ship fuel (liquid methane) load begins",
+      "start": {
+        "at": "2023-04-20T12:11:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-begins",
+      "title": "Ship LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2023-04-20T12:16:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Super Heavy Raptor engine chill",
+      "start": {
+        "at": "2023-04-20T13:16:29Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "fluid-interfaces-ventdown",
+      "title": "Fluid interfaces ventdown",
+      "start": {
+        "at": "2023-04-20T13:32:29Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "raptor-startup-sequence-begins",
+      "title": "Raptor startup sequence begins",
+      "start": {
+        "at": "2023-04-20T13:33:01Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2023-04-20T13:33:09Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas. Three Raptor engines are out at liftoff and the launch pad is damaged by the exhaust.",
+      "start": {
+        "at": "2023-04-20T13:33:09Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends but loses control; the vehicle is destroyed by the flight termination system. The stages never separated.",
+      "start": {
+        "at": "2023-04-20T13:33:09Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2023-04-20T13:37:10Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#0072B2" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2023-04-20T13:34:04Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    },
+    {
+      "id": "loss-of-thrust-vector-control",
+      "title": "Loss of thrust-vector control",
+      "description": "The vehicle loses thrust-vector control and begins to tumble.",
+      "start": {
+        "at": "2023-04-20T13:34:34Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    },
+    {
+      "id": "flight-termination-system-triggered",
+      "title": "Flight termination system triggered",
+      "description": "The autonomous flight termination system is activated.",
+      "start": {
+        "at": "2023-04-20T13:36:19Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-destroyed",
+      "title": "Vehicle destroyed",
+      "description": "The flight termination system destroys the vehicle over the Gulf of Mexico. The stages never separated.",
+      "start": {
+        "at": "2023-04-20T13:37:10Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 1",
+          "url": "https://www.spacex.com/launches/starship-flight-test"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 1",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_1"
+        }
+      ]
+    }
+  ]
+}

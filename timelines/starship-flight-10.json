@@ -1,0 +1,604 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-10",
+  "title": "Starship Flight 10",
+  "description": "Starship's tenth flight, from Starbase, Texas. Liftoff (T0) was Tuesday, August 26, 2025, at 23:30:00 UTC. Booster 16 splashed down in the Gulf of Mexico after testing an engine-out landing burn, and Ship 37 deployed eight Starlink simulators, relit a Raptor in space, and splashed down in the Indian Ocean — the first Block 2 ship to complete its flight. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "start": {
+        "at": "2025-08-26T22:15:00Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "end": {
+        "at": "2025-08-26T23:30:00Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#E69F00"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2025-08-26T22:15:00Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-08-26T22:37:00Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-08-26T22:44:40Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2025-08-26T22:48:23Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2025-08-26T22:54:08Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2025-08-26T23:10:20Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2025-08-26T23:26:40Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2025-08-26T23:27:10Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2025-08-26T23:29:30Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2025-08-26T23:29:50Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2025-08-26T23:29:57Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "countdown"
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2025-08-26T23:30:00Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "start": {
+        "at": "2025-08-26T23:30:00Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Super Heavy ascends, separates, and returns for a planned splashdown in the Gulf of Mexico, testing an engine-out landing burn. It splashes down after a brief hover.",
+      "end": {
+        "at": "2025-08-26T23:36:51Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#0072B2"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "start": {
+        "at": "2025-08-26T23:30:02Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Starship lifts off from Starbase, Texas.",
+      "category": "flight"
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2025-08-26T23:31:02Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "booster-engine-shutdown",
+      "title": "Booster engine shuts down",
+      "start": {
+        "at": "2025-08-26T23:31:33Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 10",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_10"
+        }
+      ],
+      "description": "One engine in the booster's middle ring shuts down and does not relight for the boostback or landing burns.",
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2025-08-26T23:32:36Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2025-08-26T23:32:38Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "start": {
+        "at": "2025-08-26T23:32:38Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Starship deploys eight Starlink simulators, relights a Raptor in space, survives reentry despite damage to its aft skirt, and splashes down in the Indian Ocean.",
+      "end": {
+        "at": "2025-08-27T00:36:30Z",
+        "precision": "second"
+      },
+      "style": {
+        "color": "#009E73"
+      },
+      "category": "phase"
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2025-08-26T23:32:48Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2025-08-26T23:33:38Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-hot-stage-jettison",
+      "title": "Super Heavy hot-stage jettison",
+      "start": {
+        "at": "2025-08-26T23:33:40Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2025-08-26T23:36:20Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown",
+      "title": "Super Heavy landing burn shutdown",
+      "start": {
+        "at": "2025-08-26T23:36:40Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "super-heavy-splashdown",
+      "title": "Super Heavy splashdown",
+      "start": {
+        "at": "2025-08-26T23:36:51Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 10",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_10"
+        }
+      ],
+      "description": "Booster 16 splashes down in the Gulf of Mexico, at 23:36:51 UTC, after hovering for about 11 seconds following landing burn shutdown.",
+      "category": "flight"
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2025-08-26T23:38:57Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "payload-deploy-start",
+      "title": "Payload deploy start",
+      "start": {
+        "at": "2025-08-26T23:48:27Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "payload-deploy-complete",
+      "title": "Payload deploy complete",
+      "start": {
+        "at": "2025-08-26T23:55:32Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Eight Starlink simulators are deployed — the first payload deployment on a Starship flight.",
+      "category": "flight"
+    },
+    {
+      "id": "raptor-in-space-relight-demo",
+      "title": "Raptor in-space relight demo",
+      "start": {
+        "at": "2025-08-27T00:07:48Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2025-08-27T00:17:29Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 10",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_10"
+        }
+      ],
+      "description": "Starship is damaged by an explosion in the engine compartment during reentry but survives.",
+      "category": "flight"
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2025-08-27T00:33:15Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2025-08-27T00:34:30Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2025-08-27T00:36:14Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2025-08-27T00:36:20Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "category": "flight"
+    },
+    {
+      "id": "starship-splashdown",
+      "title": "Starship splashdown",
+      "start": {
+        "at": "2025-08-27T00:36:30Z",
+        "precision": "second"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 10",
+          "url": "https://www.spacex.com/launches/starship-flight-10"
+        }
+      ],
+      "description": "Ship 37 splashes down in the Indian Ocean, at 00:36:30 UTC on August 27 — the first Block 2 ship to complete its flight.",
+      "category": "flight"
+    }
+  ]
+}

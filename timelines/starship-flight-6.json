@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-6",
+  "title": "Starship Flight 6",
+  "description": "Starship's 6th flight, from Starbase, Texas. T0 was Tuesday, November 19, 2024, at 22:00:00 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. The booster catch was aborted after a tower health check failed and Booster 13 splashed down in the Gulf of Mexico; Ship 31 relit a Raptor engine in space for the first time and splashed down in the Indian Ocean in daylight. The final Block 1 flight.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2024-11-19T20:45:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-11-19T22:00:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2024-11-19T20:45:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel load underway",
+      "start": {
+        "at": "2024-11-19T21:10:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX load underway",
+      "start": {
+        "at": "2024-11-19T21:10:39Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2024-11-19T21:18:45Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2024-11-19T21:24:21Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2024-11-19T21:40:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2024-11-19T21:56:40Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2024-11-19T21:57:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2024-11-19T21:59:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2024-11-19T21:59:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2024-11-19T21:59:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2024-11-19T22:00:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and returns toward the tower before diverting to the Gulf.",
+      "start": {
+        "at": "2024-11-19T22:00:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-11-19T22:06:51Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2024-11-19T22:00:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2024-11-19T22:01:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2024-11-19T22:02:32Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2024-11-19T22:02:39Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship relights a Raptor in space, reenters, and splashes down in daylight.",
+      "start": {
+        "at": "2024-11-19T22:02:39Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-11-19T23:05:24Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2024-11-19T22:02:44Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2024-11-19T22:03:38Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "hot-stage-jettison",
+      "title": "Hot-stage jettison",
+      "start": {
+        "at": "2024-11-19T22:03:40Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-transonic",
+      "title": "Super Heavy is transonic",
+      "start": {
+        "at": "2024-11-19T22:06:25Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2024-11-19T22:06:34Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-splashdown",
+      "title": "Super Heavy landing burn shutdown and splashdown",
+      "description": "The catch is aborted after a tower health check fails; the booster diverts to a soft splashdown in the Gulf of Mexico.",
+      "start": {
+        "at": "2024-11-19T22:06:51Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2024-11-19T22:08:27Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "raptor-in-space-relight-start",
+      "title": "Raptor in-space relight start",
+      "description": "First Raptor engine relight in the vacuum of space.",
+      "start": {
+        "at": "2024-11-19T22:37:46Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "raptor-in-space-relight-shutdown",
+      "title": "Raptor in-space relight shutdown",
+      "start": {
+        "at": "2024-11-19T22:37:52Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2024-11-19T22:47:13Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2024-11-19T23:02:06Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2024-11-19T23:03:12Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2024-11-19T23:04:56Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2024-11-19T23:05:01Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    },
+    {
+      "id": "starship-splashdown",
+      "title": "Starship splashdown",
+      "description": "Starship splashes down in the Indian Ocean in daylight.",
+      "start": {
+        "at": "2024-11-19T23:05:24Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 6",
+          "url": "https://www.spacex.com/launches/starship-flight-6"
+        }
+      ]
+    }
+  ]
+}

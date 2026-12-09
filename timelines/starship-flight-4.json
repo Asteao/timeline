@@ -1,0 +1,596 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-4",
+  "title": "Starship Flight 4",
+  "description": "Starship's fourth flight test, from Starbase, Texas. Liftoff (T0) was Thursday, June 6, 2024, at 12:50:00 UTC. Times are the countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0, cross-checked against Wikipedia. Both stages made controlled soft splashdowns \u2014 the booster in the Gulf of Mexico and the ship in the Indian Ocean, the first controlled ship reentry.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2024-06-06T11:35:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-06-06T12:50:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#E69F00" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2024-06-06T11:35:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-begins",
+      "title": "Ship fuel (liquid methane) load begins",
+      "start": {
+        "at": "2024-06-06T12:01:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-begins",
+      "title": "Ship LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2024-06-06T12:03:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-begins",
+      "title": "Booster fuel (liquid methane) load begins",
+      "start": {
+        "at": "2024-06-06T12:10:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-begins",
+      "title": "Booster LOX (liquid oxygen) load begins",
+      "start": {
+        "at": "2024-06-06T12:13:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2024-06-06T12:30:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2024-06-06T12:46:40Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2024-06-06T12:47:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2024-06-06T12:49:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "flame-deflector-activation",
+      "title": "Flame deflector activation",
+      "start": {
+        "at": "2024-06-06T12:49:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2024-06-06T12:49:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2024-06-06T12:50:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas. All 33 Raptor engines start for a full-duration ascent burn. One engine shuts down three seconds after liftoff.",
+      "start": {
+        "at": "2024-06-06T12:50:00Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and makes a soft splashdown in the Gulf of Mexico.",
+      "start": {
+        "at": "2024-06-06T12:50:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-06-06T12:57:24Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#0072B2" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2024-06-06T12:51:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2024-06-06T12:52:46Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2024-06-06T12:52:51Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship separates by hot-staging, coasts through space, reenters in a controlled descent, and makes a soft splashdown in the Indian Ocean.",
+      "start": {
+        "at": "2024-06-06T12:52:51Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-06-06T13:55:57Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": { "color": "#009E73" },
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2024-06-06T12:52:57Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2024-06-06T12:53:47Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-hot-stage-jettison",
+      "title": "Super Heavy hot-stage jettison",
+      "start": {
+        "at": "2024-06-06T12:54:04Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "description": "12 of 13 engines ignite for the landing burn.",
+      "start": {
+        "at": "2024-06-06T12:57:09Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-splashdown",
+      "title": "Super Heavy landing burn shutdown and splashdown",
+      "description": "The booster makes a soft splashdown in the Gulf of Mexico.",
+      "start": {
+        "at": "2024-06-06T12:57:24Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2024-06-06T12:58:37Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "starship-atmospheric-reentry",
+      "title": "Starship atmospheric reentry",
+      "description": "Starship reenters in a controlled descent, though its flaps and heat shield are damaged by peak heating.",
+      "start": {
+        "at": "2024-06-06T13:34:54Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2024-06-06T13:55:36Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2024-06-06T13:55:39Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    },
+    {
+      "id": "starship-landing-burn-shutdown-and-splashdown",
+      "title": "Starship landing burn shutdown and splashdown",
+      "description": "Starship makes a soft splashdown in the Indian Ocean, the first controlled ship reentry and splashdown.",
+      "start": {
+        "at": "2024-06-06T13:55:57Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX \u2014 Starship Flight 4",
+          "url": "https://www.spacex.com/launches/starship-flight-4"
+        },
+        {
+          "label": "Wikipedia \u2014 Starship flight test 4",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_4"
+        }
+      ]
+    }
+  ]
+}

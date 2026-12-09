@@ -1,0 +1,573 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-13",
+  "title": "Starship Flight 13",
+  "description": "Starship's 13th flight, from Starbase, Texas. Liftoff (T0) was Friday, July 24, 2026, at 22:51:00 UTC, on the third attempt after a T-0 abort on July 16 and a weather scrub on July 23. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. The first Starship flight to deploy operational Starlink V3 satellites (20 of them, in suborbit). The booster was lost in a hard splashdown in the Gulf of America after only ten of thirteen engines relit for the landing burn; Starship splashed down intact in the Indian Ocean and was later recovered.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2026-07-24T22:01:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-07-24T22:51:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2026-07-24T22:01:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2026-07-24T22:13:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2026-07-24T22:14:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2026-07-24T22:15:35Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel load underway",
+      "start": {
+        "at": "2026-07-24T22:16:12Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2026-07-24T22:29:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2026-07-24T22:48:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2026-07-24T22:48:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2026-07-24T22:50:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2026-07-24T22:50:43Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2026-07-24T22:50:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2026-07-24T22:51:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2026-07-24T22:51:00Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and completes the high-thrust portion of its boostback burn, but is lost in a hard splashdown in the Gulf of America after only ten engines relit for the landing burn.",
+      "start": {
+        "at": "2026-07-24T22:51:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-07-24T22:57:53Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2026-07-24T22:51:58Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2026-07-24T22:53:18Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2026-07-24T22:53:21Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship deploys 20 operational Starlink V3 satellites, re-enters, and splashes down intact in the Indian Ocean.",
+      "start": {
+        "at": "2026-07-24T22:53:21Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-07-24T23:56:21Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2026-07-24T22:53:25Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2026-07-24T22:54:03Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2026-07-24T22:57:27Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown",
+      "title": "Super Heavy landing burn shutdown",
+      "start": {
+        "at": "2026-07-24T22:57:53Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2026-07-24T22:59:05Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-demo-start",
+      "title": "Payload deploy demo start",
+      "start": {
+        "at": "2026-07-24T23:07:40Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-demo-complete",
+      "title": "Payload deploy demo complete",
+      "start": {
+        "at": "2026-07-24T23:18:39Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "raptor-in-space-relight-demo",
+      "title": "Raptor in-space relight demo",
+      "start": {
+        "at": "2026-07-24T23:29:58Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2026-07-24T23:38:30Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2026-07-24T23:53:23Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2026-07-24T23:54:01Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2026-07-24T23:56:01Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2026-07-24T23:56:03Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-3-to-2-engines",
+      "title": "Landing burn 3 to 2 engines",
+      "start": {
+        "at": "2026-07-24T23:56:12Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-2-to-1-engine",
+      "title": "Landing burn 2 to 1 engine",
+      "start": {
+        "at": "2026-07-24T23:56:19Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    },
+    {
+      "id": "an-exciting-landing",
+      "title": "An exciting landing!",
+      "description": "Starship splashes down intact in the Indian Ocean.",
+      "start": {
+        "at": "2026-07-24T23:56:21Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 13",
+          "url": "https://www.spacex.com/launches/starship-flight-13"
+        }
+      ]
+    }
+  ]
+}

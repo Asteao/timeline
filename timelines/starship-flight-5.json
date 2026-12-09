@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-5",
+  "title": "Starship Flight 5",
+  "description": "Starship's 5th flight, from Starbase, Texas. T0 was Sunday, October 13, 2024, at 12:25:00 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. Super Heavy Booster 12 was caught by Mechazilla on the first attempt, and Ship 30 splashed down in the Indian Ocean 1 hour, 5 minutes and 40 seconds after liftoff.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2024-10-13T11:10:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-10-13T12:25:00Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2024-10-13T11:10:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel load underway",
+      "start": {
+        "at": "2024-10-13T11:35:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX load underway",
+      "start": {
+        "at": "2024-10-13T11:36:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2024-10-13T11:44:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2024-10-13T11:50:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2024-10-13T12:05:20Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2024-10-13T12:21:40Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2024-10-13T12:22:10Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2024-10-13T12:24:30Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2024-10-13T12:24:50Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2024-10-13T12:24:57Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2024-10-13T12:25:00Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and returns to be caught by the tower.",
+      "start": {
+        "at": "2024-10-13T12:25:00Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-10-13T12:31:56Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2024-10-13T12:25:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2024-10-13T12:26:02Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2024-10-13T12:27:35Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2024-10-13T12:27:40Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship coasts to the Indian Ocean and splashes down.",
+      "start": {
+        "at": "2024-10-13T12:27:40Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2024-10-13T13:30:40Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2024-10-13T12:27:45Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2024-10-13T12:28:41Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "hot-stage-jettison",
+      "title": "Hot-stage jettison",
+      "start": {
+        "at": "2024-10-13T12:28:43Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-supersonic",
+      "title": "Super Heavy is supersonic",
+      "start": {
+        "at": "2024-10-13T12:31:08Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2024-10-13T12:31:30Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-catch",
+      "title": "Super Heavy landing burn shutdown and catch",
+      "description": "Super Heavy is caught by Mechazilla — the first booster catch.",
+      "start": {
+        "at": "2024-10-13T12:31:56Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        },
+        {
+          "label": "Wikipedia — Starship flight test 5",
+          "url": "https://en.wikipedia.org/wiki/Starship_flight_test_5"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2024-10-13T12:33:27Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2024-10-13T13:13:03Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2024-10-13T13:27:34Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2024-10-13T13:28:43Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2024-10-13T13:30:15Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2024-10-13T13:30:20Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    },
+    {
+      "id": "starship-splashdown",
+      "title": "Starship splashdown",
+      "description": "Starship splashes down in the Indian Ocean.",
+      "start": {
+        "at": "2024-10-13T13:30:40Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 5",
+          "url": "https://www.spacex.com/launches/starship-flight-5"
+        }
+      ]
+    }
+  ]
+}
