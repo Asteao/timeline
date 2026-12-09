@@ -1,0 +1,15 @@
+# Cache policy for the app's files. The app is redeployed on every
+# push to main, and the files below change with it, so they must
+# not sit in a browser's cache for hours after a deploy: the
+# browser revalidates them on every load and gets the new version
+# as soon as it is deployed (a 304 when nothing changed).
+# Without this, app.js was served with a 4-hour cache, so a new
+# version could take hours to reach a returning visitor.
+# (Cloudflare Pages reads this file from the deployed root.
+# index.html already gets max-age=0 from Cloudflare itself.)
+/app.js
+  Cache-Control: no-cache
+/styles.css
+  Cache-Control: no-cache
+/timelines/*
+  Cache-Control: no-cache
