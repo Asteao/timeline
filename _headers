@@ -5,11 +5,10 @@
 # as soon as it is deployed (a 304 when nothing changed).
 # Without this, app.js was served with a 4-hour cache, so a new
 # version could take hours to reach a returning visitor.
-# (Cloudflare Pages reads this file from the deployed root.
-# index.html already gets max-age=0 from Cloudflare itself.)
-/app.js
+# (Cloudflare Pages reads this file from the deployed root.)
+/*.js
   Cache-Control: no-cache
-/styles.css
+/*.css
   Cache-Control: no-cache
 /timelines/*
   Cache-Control: no-cache
