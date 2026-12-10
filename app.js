@@ -891,6 +891,11 @@
         label.addEventListener('click', () => maximizeEvent(event, frac / 100));
         const size = landscape ? label.offsetWidth : label.offsetHeight;
         const centre = (frac / 100) * trackLength;
+        // Remember the position and along-track size for
+        // updateOnscreenLabelVisibility: a hidden label measures 0,
+        // so the scroll-time fit check reads these instead.
+        label._frac = frac / 100;
+        label._alongSize = size;
         const interval = [centre - size / 2 - LABEL_GAP, centre + size / 2 + LABEL_GAP];
         const lane = lanes.findIndex((placed) => placed.every(([from, to]) => interval[1] <= from || interval[0] >= to));
         if (lane === -1) {
@@ -904,6 +909,50 @@
       updateOffscreenLabels();
       updateMinimapViewport();
       updateTicks();
+      updateOnscreenLabelVisibility();
+    }
+
+    // On-screen labels are centred on their event, so one whose
+    // event sits near a viewport edge extends past the edge and is
+    // cut off — the portrait version of the landscape bug where
+    // labels near the left or right edge were cut off. Hide such a
+    // label instead: it reappears as soon as its event moves far
+    // enough from the edge, and the off-screen label takes over
+    // once the event leaves the viewport. The fit check reads the
+    // position and size stored at placement time, because a hidden
+    // label measures 0. Runs on scroll as well as on layout, since
+    // scrolling moves the viewport relative to the track.
+    function updateOnscreenLabelVisibility() {
+      if (!labelTargets.length) {
+        return;
+      }
+      const landscape = window.matchMedia('(orientation: landscape)').matches;
+      const rect = track.getBoundingClientRect();
+      const trackLength = landscape ? rect.width : rect.height;
+      if (!trackLength) {
+        return;
+      }
+      const scroll = landscape ? window.scrollX : window.scrollY;
+      const viewport = landscape ? window.innerWidth : window.innerHeight;
+      const trackStart = (landscape ? rect.left : rect.top) + scroll;
+      // Viewport edges in track px; negative / past the end when the
+      // viewport extends into the end padding past the track.
+      const viewTopPx = scroll - trackStart;
+      const viewBottomPx = scroll + viewport - trackStart;
+      const edgeGap = 8;
+      track.querySelectorAll('.event-label').forEach((label) => {
+        // Off-screen labels are pinned to fit by placeOffscreenLabel.
+        if (label.classList.contains('offscreen-label')) {
+          return;
+        }
+        if (label._frac === undefined || label._alongSize === undefined) {
+          return;
+        }
+        const centre = label._frac * trackLength;
+        const fits = centre - label._alongSize / 2 >= viewTopPx + edgeGap
+          && centre + label._alongSize / 2 <= viewBottomPx - edgeGap;
+        label.style.display = fits ? '' : 'none';
+      });
     }
 
     // The fraction of the timeline currently on screen, clamped
@@ -1009,6 +1058,7 @@
       offscreenRaf = requestAnimationFrame(() => {
         offscreenRaf = 0;
         updateOffscreenLabels();
+        updateOnscreenLabelVisibility();
         updateMinimapViewport();
         updateTicks();
       });

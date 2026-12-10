@@ -566,10 +566,18 @@
         transform: translate(-50%, -50%);
       }
 
-      /* Above/below the line means left/right of it here. */
+      /* Above/below the line means left/right of it here. Narrow
+         the labels on a narrow phone so a left-lane label fits
+         between the fixed minimap strip (right edge 40px) and the
+         track: the label's right edge sits 14px left of the track
+         centre, so its width must stay under half the viewport
+         minus 62px (14 + 40 + an 8px gap), capped at the usual
+         180px on wider screens. Without this the left-lane labels
+         slide under the minimap and their left side is cut off. */
       .event-label {
         top: var(--pos);
         transform: translateY(-50%);
+        max-width: min(180px, calc(50vw - 62px));
       }
 
       .event-label.offscreen-before .event-label-title::before {
