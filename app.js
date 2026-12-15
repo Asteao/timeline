@@ -7,7 +7,7 @@
     // the timeline instead of the one on the live site.
     // window.location is absent in the test harnesses, which load
     // their data through a stubbed fetch, so default there.
-    const DEFAULT_TIMELINE_ID = 'martin-2026-in-builds';
+    const DEFAULT_TIMELINE_ID = 'starship-flights';
     const timelineIdFromUrl = () => {
       const loc = window.location;
       if (!loc) {
