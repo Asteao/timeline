@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "id": "starship-flight-16",
+  "title": "Starship Flight 16",
+  "description": "Starship's 16th flight, from Starbase, Texas. Liftoff (T0) was Monday, December 21, 2026, at 21:14:56 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. Booster 23 was caught by Mechazilla, and Ship 43 deployed 24 Starlink V3 satellites and entered its orbital coast. The ship outcome is still pending and this timeline will be updated once it is known.",
+  "categories": [
+    {
+      "id": "countdown",
+      "label": "Countdown"
+    },
+    {
+      "id": "flight",
+      "label": "Flight"
+    },
+    {
+      "id": "phase",
+      "label": "Phase"
+    }
+  ],
+  "events": [
+    {
+      "id": "pre-launch",
+      "title": "Pre-launch",
+      "description": "Propellant loading, engine chill and final checks before liftoff.",
+      "start": {
+        "at": "2026-12-21T20:24:56Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-12-21T21:14:56Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#E69F00"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-poll-go-propellant-load",
+      "title": "SpaceX Flight Director conducts poll and verifies GO for propellant load",
+      "start": {
+        "at": "2026-12-21T20:24:56Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "ship-lox-load-underway",
+      "title": "Ship LOX (liquid oxygen) load underway",
+      "start": {
+        "at": "2026-12-21T20:38:51Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "booster-lox-load-underway",
+      "title": "Booster LOX load underway",
+      "start": {
+        "at": "2026-12-21T20:39:03Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "ship-fuel-load-underway",
+      "title": "Ship fuel (liquid methane) load underway",
+      "start": {
+        "at": "2026-12-21T20:40:02Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "booster-fuel-load-underway",
+      "title": "Booster fuel (liquid methane) load underway",
+      "start": {
+        "at": "2026-12-21T20:41:01Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "raptor-engine-chill",
+      "title": "Raptor begins engine chill on booster and ship",
+      "start": {
+        "at": "2026-12-21T20:53:16Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "booster-propellant-load-complete",
+      "title": "Booster propellant load complete",
+      "start": {
+        "at": "2026-12-21T21:12:06Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "ship-propellant-load-complete",
+      "title": "Ship propellant load complete",
+      "start": {
+        "at": "2026-12-21T21:12:46Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "flight-director-go-for-launch",
+      "title": "SpaceX flight director verifies GO for launch",
+      "start": {
+        "at": "2026-12-21T21:14:26Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "flame-diverter-activation",
+      "title": "Flame diverter activation",
+      "start": {
+        "at": "2026-12-21T21:14:39Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "booster-engine-startup-command",
+      "title": "Booster engine startup command",
+      "start": {
+        "at": "2026-12-21T21:14:53Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "excitement-guaranteed",
+      "title": "Excitement guaranteed",
+      "start": {
+        "at": "2026-12-21T21:14:56Z",
+        "precision": "second"
+      },
+      "category": "countdown",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "liftoff",
+      "title": "Liftoff",
+      "description": "Starship lifts off from Starbase, Texas.",
+      "start": {
+        "at": "2026-12-21T21:14:56Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "booster-flight",
+      "title": "Booster flight",
+      "description": "Super Heavy ascends, separates, and returns to be caught by the tower.",
+      "start": {
+        "at": "2026-12-21T21:14:56Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-12-21T21:21:25Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#0072B2"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "max-q",
+      "title": "Max Q (moment of peak aerodynamic stress on the rocket)",
+      "start": {
+        "at": "2026-12-21T21:15:54Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-meco",
+      "title": "Super Heavy MECO (most engines cut off)",
+      "start": {
+        "at": "2026-12-21T21:17:14Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "hot-staging",
+      "title": "Hot-staging (Starship Raptor ignition and stage separation)",
+      "start": {
+        "at": "2026-12-21T21:17:16Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-start",
+      "title": "Super Heavy boostback burn start",
+      "start": {
+        "at": "2026-12-21T21:17:21Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-boostback-burn-shutdown",
+      "title": "Super Heavy boostback burn shutdown",
+      "start": {
+        "at": "2026-12-21T21:17:58Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-start",
+      "title": "Super Heavy landing burn start",
+      "start": {
+        "at": "2026-12-21T21:21:00Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "super-heavy-landing-burn-shutdown-and-catch",
+      "title": "Super Heavy landing burn shutdown and catch",
+      "description": "Booster 23 is caught by Mechazilla — the first catch of a V3 Super Heavy booster.",
+      "start": {
+        "at": "2026-12-21T21:21:25Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-engine-cutoff",
+      "title": "Starship engine cutoff",
+      "start": {
+        "at": "2026-12-21T21:23:04Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-orbital-insertion-burn-start",
+      "title": "Starship orbital insertion burn start",
+      "start": {
+        "at": "2026-12-21T21:40:52Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-orbital-insertion-burn-shutdown",
+      "title": "Starship orbital insertion burn shutdown",
+      "start": {
+        "at": "2026-12-21T21:41:12Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-start",
+      "title": "Payload deploy start",
+      "start": {
+        "at": "2026-12-21T21:49:43Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "payload-deploy-complete",
+      "title": "Payload deploy complete",
+      "start": {
+        "at": "2026-12-21T22:30:06Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "early-hawaii-return-check",
+      "title": "Early Hawaii Return Check",
+      "start": {
+        "at": "2026-12-21T22:42:32Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "mid-chile-return-check",
+      "title": "Mid Chile Return Check",
+      "start": {
+        "at": "2026-12-22T04:17:49Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
       "label": "Flight"
     }
   ],
-  "description": "Every Starship integrated flight test, from the first launch in April 2023 to Flight 15 in November 2026. Each event is one launch, at its liftoff time; its source links to that flight's full timeline.",
+  "description": "Every Starship integrated flight test, from the first launch in April 2023 to Flight 16 in December 2026. Each event is one launch, at its liftoff time; its source links to that flight's full timeline.",
   "events": [
     {
       "category": "flight",
@@ -246,6 +246,22 @@
         "precision": "second"
       },
       "title": "Starship Flight 15"
+    },
+    {
+      "category": "flight",
+      "description": "Booster 23 was caught by Mechazilla — the first V3 booster catch — and Ship 43 deployed 24 Starlink V3 satellites; the ship catch is still to come.",
+      "id": "starship-flight-16",
+      "sources": [
+        {
+          "label": "Starship Flight 16 timeline",
+          "url": "https://timeline.asteao.net/starship-flight-16"
+        }
+      ],
+      "start": {
+        "at": "2026-12-21T21:14:56Z",
+        "precision": "second"
+      },
+      "title": "Starship Flight 16"
     }
   ],
   "id": "starship-flights",
