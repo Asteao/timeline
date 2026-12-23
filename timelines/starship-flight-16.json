@@ -2,7 +2,7 @@
   "schema_version": 1,
   "id": "starship-flight-16",
   "title": "Starship Flight 16",
-  "description": "Starship's 16th flight, from Starbase, Texas. Liftoff (T0) was Monday, December 21, 2026, at 21:14:56 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. Booster 23 was caught by Mechazilla, and Ship 43 deployed 24 Starlink V3 satellites and entered its orbital coast. The ship outcome is still pending and this timeline will be updated once it is known.",
+  "description": "Starship's 16th flight, from Starbase, Texas. Liftoff (T0) was Monday, December 21, 2026, at 21:14:56 UTC. Times are the approximate countdown and flight timeline published by SpaceX, converted from T-minus / T-plus offsets from T0. Booster 23 was caught by Mechazilla, and Ship 43 deployed 24 Starlink V3 satellites, coasted for about 22 hours, and was caught by Mechazilla on Tuesday, December 22, 2026 — the first recovery of an entire orbital launch system.",
   "categories": [
     {
       "id": "countdown",
@@ -306,6 +306,29 @@
       ]
     },
     {
+      "id": "ship-flight",
+      "title": "Ship flight",
+      "description": "Starship coasts for about 22 hours, deploys Starlink satellites, and returns to be caught.",
+      "start": {
+        "at": "2026-12-21T21:17:16Z",
+        "precision": "second"
+      },
+      "end": {
+        "at": "2026-12-22T19:47:05Z",
+        "precision": "second"
+      },
+      "category": "phase",
+      "style": {
+        "color": "#009E73"
+      },
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
       "id": "super-heavy-boostback-burn-start",
       "title": "Super Heavy boostback burn start",
       "start": {
@@ -461,6 +484,172 @@
       "title": "Mid Chile Return Check",
       "start": {
         "at": "2026-12-22T04:17:49Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "final-hawaii-return-check",
+      "title": "Final Hawaii Return Check",
+      "start": {
+        "at": "2026-12-22T17:53:28Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "deorbit-burn-start",
+      "title": "Deorbit burn start",
+      "start": {
+        "at": "2026-12-22T18:50:23Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "deorbit-burn-shutdown",
+      "title": "Deorbit burn shutdown",
+      "start": {
+        "at": "2026-12-22T18:50:33Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-entry",
+      "title": "Starship entry",
+      "start": {
+        "at": "2026-12-22T19:24:57Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-transonic",
+      "title": "Starship is transonic",
+      "start": {
+        "at": "2026-12-22T19:44:03Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-subsonic",
+      "title": "Starship is subsonic",
+      "start": {
+        "at": "2026-12-22T19:44:43Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-start",
+      "title": "Landing burn start",
+      "start": {
+        "at": "2026-12-22T19:46:47Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "landing-flip",
+      "title": "Landing flip",
+      "start": {
+        "at": "2026-12-22T19:46:48Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-3-to-2-engines",
+      "title": "Landing burn 3 to 2 engines",
+      "start": {
+        "at": "2026-12-22T19:46:57Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "landing-burn-2-to-1-engine",
+      "title": "Landing burn 2 to 1 engine",
+      "start": {
+        "at": "2026-12-22T19:47:04Z",
+        "precision": "second"
+      },
+      "category": "flight",
+      "sources": [
+        {
+          "label": "SpaceX — Starship Flight 16",
+          "url": "https://www.spacex.com/launches/starship-flight-16"
+        }
+      ]
+    },
+    {
+      "id": "starship-landing-burn-shutdown-and-catch",
+      "title": "Starship landing burn shutdown and catch",
+      "description": "Ship 43 is caught by Mechazilla — completing the first recovery of an entire orbital launch system.",
+      "start": {
+        "at": "2026-12-22T19:47:05Z",
         "precision": "second"
       },
       "category": "flight",
